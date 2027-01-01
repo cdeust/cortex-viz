@@ -29,7 +29,7 @@
 // (ossf/scorecard checks/raw/fuzzing.go, languageFuzzSpecs[clients.JavaScript])
 // and would not see a `.mjs` file. vitest.config.mjs includes both patterns.
 import { describe, it, expect, beforeAll } from 'vitest';
-import fc from 'fast-check';
+import * as fc from 'fast-check';
 import { loadScript } from './helpers/load-globals.mjs';
 
 // Arbitrary tuned at the failure mode: unicode text alone almost never
